@@ -40,30 +40,8 @@ The comment topics come from keyword matching, so they are estimates and miss so
 Some groups are small (for example the 224 unhappy office furniture comments, and sellers with 50 to 400 orders), so differences there are only suggestive.
 The data covers 2016 to 2018 only.
 
-Repository structure
-olist-late-delivery-analysis/
-├── README.md
-├── sql/
-│   ├── 01_create_tables.sql
-│   ├── 02_load_data.sql
-│   ├── 03_clean_data.sql
-│   └── 04_analysis.sql
-├── python/
-│   └── olist_analysis.ipynb
-└── powerbi/
-    ├── olist_dashboard.pbix
-    └── screenshots/
-        ├── page1_delivery_and_reviews.png
-        └── page2_why_customers_are_unhappy.png
 Dashboard
 
 Page 1: Delivery and reviews
-
 Page 2: Why customers are unhappy
 
-How to reproduce
-Download the dataset from Kaggle and unzip it.
-Run sql/01_create_tables.sql, then sql/02_load_data.sql (change the file paths to your own folder).
-Run sql/03_clean_data.sql, then sql/04_analysis.sql.
-Open python/olist_analysis.ipynb. It asks for your MySQL password when it connects, so no password is stored in the notebook.
-Open powerbi/olist_dashboard.pbix in Power BI Desktop (it reads the CSV files exported by the notebook).
